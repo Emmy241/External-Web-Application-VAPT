@@ -115,12 +115,4 @@ Reflections and technical takeaways from this engagement are documented separate
 
 ---
 
-## Contact
-
-- **LinkedIn:** https://linkedin.com/in/emmanuelajayi241
-- **Email:** ajayiemmy241@gmail.com
-
----
-
 *This repository is for professional demonstration purposes only. No sensitive system details are disclosed.*
-```
